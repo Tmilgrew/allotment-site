@@ -32,6 +32,8 @@ h3 { font-size: 17px; margin: 20px 0 4px; }
 p, li { margin: 0 0 12px; }
 ul { padding-left: 22px; }
 a { color: var(--link); }
+.badge { margin: 24px 0; }
+.badge a { display: inline-block; line-height: 0; }
 .meta { color: var(--muted); font-size: 15px; margin-bottom: 24px; }
 footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 15px; }
 footer a { color: var(--muted); }
